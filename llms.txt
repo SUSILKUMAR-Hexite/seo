@@ -1,0 +1,12 @@
+# Sunrise Bakery
+
+> Welcome to Sunrise Bakery. Browse our menu of breads, cakes, cookies, pastries, buns and croissants, and get in touch to find out more about us.
+
+## Pages
+
+- [Sunrise Bakery | Breads, Cakes, Cookies and Pastries](https://seo-taupe-kappa.vercel.app/): Welcome to Sunrise Bakery. Browse our menu of breads, cakes, cookies, pastries, buns and croissants, and get in touch to find out more about us.
+- [About Sunrise Bakery | Our Story and Who We Are](https://seo-taupe-kappa.vercel.app/about.html): Read the story behind Sunrise Bakery and learn more about who we are and what we bake, from breads and cakes to cookies and pastries.
+- [Custom Cakes and Party Orders | Sunrise Bakery Services](https://seo-taupe-kappa.vercel.app/services.html): Sunrise Bakery services include custom cakes, party orders, office breakfast boxes and home delivery. Call us to ask about details and how to order.
+- [Bakery Menu | Breads, Cakes, Cookies | Sunrise Bakery](https://seo-taupe-kappa.vercel.app/page2.html): Browse the Sunrise Bakery menu to see our breads, cakes, cookies, pastries, buns and croissants, all in one place. Get in touch to find out more.
+- [How to Make Sourdough Bread at Home | Sunrise Bakery](https://seo-taupe-kappa.vercel.app/blog-post-1.html): Learn how sourdough bread works, how to make a starter in about a week and how to bake a loaf at home, with tips from the bakers at Sunrise Bakery.
+- [Contact Sunrise Bakery | Get in Touch](https://seo-taupe-kappa.vercel.app/contact.html): Get in touch with Sunrise Bakery. Find our contact details on this page and ask us about our breads, cakes, cookies and pastries.
